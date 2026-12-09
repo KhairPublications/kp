@@ -1,5 +1,130 @@
 [
   {
+    "slug": "sufism-science-technology-gcu-2026",
+    "date": "2026-12-01",
+    "dateLabel": "December 1&ndash;2, 2026",
+    "city": "Lahore",
+    "shortTitle": "Sufism, Science and Technology, GCU Lahore",
+    "title": "Sufism, Science and Technology",
+    "subtitle": "1st International Conference at Government College University, Lahore",
+    "badge": "International Conference &bull; GC University, Lahore",
+    "summary": "The first international conference on Sufism, science and technology at GC University, Lahore. Sahibzada Muhammad Saeed Bhorvi spoke in the first session on 2 December.",
+    "poster": "gcu_sst_2026_poster",
+    "posterAlt": "Conference poster: 1st International Conference on Sufism, Science and Technology, GC University, Lahore",
+    "meta": [
+      {
+        "icon": "far fa-calendar-alt",
+        "label": "Dates",
+        "value": "Tuesday and Wednesday, December 1&ndash;2, 2026"
+      },
+      {
+        "icon": "fas fa-location-dot",
+        "label": "Venue",
+        "value": "Bukhari Auditorium, Government College University, Lahore"
+      },
+      {
+        "icon": "fas fa-building-columns",
+        "label": "Organizer",
+        "value": "<strong>Al-Shadhili Research Centre for Sufism, Science and Technology</strong>, GC University, Lahore"
+      },
+      {
+        "icon": "fas fa-user-tie",
+        "label": "Patron-in-Chief",
+        "value": "<strong>Prof. Dr. Muhammad Omer Chaudhry</strong>, Vice Chancellor, GC University, Lahore"
+      },
+      {
+        "icon": "fas fa-user-gear",
+        "label": "Chief Organizer",
+        "value": "<strong>Dr. Muhammad Abid Nadeem</strong>, Director, Al-Shadhili Research Centre for Sufism"
+      },
+      {
+        "icon": "fas fa-microphone-lines",
+        "label": "Keynote Speakers",
+        "value": "<strong>Prof. Dr. Shah Mohyuddin Hashmi</strong>, Allama Iqbal Open University, and <strong>Dr. Saeed Ahmad Saeedi</strong>, University of the Punjab"
+      },
+      {
+        "icon": "fas fa-comments",
+        "label": "Speakers",
+        "value": "<strong>Sahibzada Muhammad Saeed Bhorvi</strong>, Pir of Bhor Sharif and Founder, Khair Publications (1st session, December 2), and <strong>Dr. Bilal Aslam</strong>, University of Lahore"
+      },
+      {
+        "icon": "fas fa-earth-asia",
+        "label": "Participants",
+        "value": "Scholars from Pakistan, Türkiye, the USA, the UK, Malaysia, Bangladesh, Iran and Azerbaijan"
+      }
+    ],
+    "description": [
+      "The Al-Shadhili Research Centre of GC University, Lahore, held its first international conference on Sufism, science and technology. Sahibzada Muhammad Saeed Bhorvi spoke in the first session on 2 December. The sessions discussed Sufi thought on the responsible use of technology and artificial intelligence, contemplative practice and mental well-being, and care for the natural world."
+    ],
+    "highlights": [
+      {
+        "image": "gcu_sst_2026_address_sms",
+        "alt": "Sahibzada Muhammad Saeed Bhorvi at the GC University podium",
+        "icon": "fas fa-microphone",
+        "title": "Address",
+        "caption": "Sahibzada Muhammad Saeed Bhorvi addressing the conference.",
+        "anchor": "photo-gallery",
+        "linkTitle": "View Address in Gallery",
+        "imageStyle": "object-position: center 20%;"
+      },
+      {
+        "image": "gcu_sst_2026_certificate_stage",
+        "alt": "Certificate presentation on the conference stage",
+        "icon": "fas fa-award",
+        "title": "On Stage",
+        "caption": "Certificate presentation on the stage of Bukhari Auditorium.",
+        "anchor": "photo-gallery",
+        "linkTitle": "View On Stage in Gallery",
+        "imageStyle": "object-position: center 40%;"
+      },
+      {
+        "image": "gcu_sst_2026_certificate_presentation",
+        "alt": "Sahibzada Muhammad Saeed Bhorvi receiving a certificate",
+        "icon": "fas fa-certificate",
+        "title": "Certificate",
+        "caption": "Presentation of a certificate to Sahibzada Muhammad Saeed Bhorvi.",
+        "anchor": "photo-gallery",
+        "linkTitle": "View Certificate in Gallery",
+        "imageStyle": "object-position: center 30%;"
+      }
+    ],
+    "videosBlurb": "Video highlights from the conference at GC University, Lahore.",
+    "videos": [],
+    "galleryBlurb": "Moments from the conference at Bukhari Auditorium, GC University, Lahore.",
+    "gallery": [
+      {
+        "image": "gcu_sst_2026_address_sms",
+        "imageStyle": "object-position: center 20%;",
+        "span": "col-lg-4 col-md-4",
+        "delay": 100,
+        "alt": "Sahibzada Muhammad Saeed Bhorvi addressing the conference at the GC University podium",
+        "icon": "fas fa-microphone",
+        "title": "Address",
+        "caption": "Sahibzada Muhammad Saeed Bhorvi addressing the first session on 2 December."
+      },
+      {
+        "image": "gcu_sst_2026_certificate_stage",
+        "imageStyle": "object-position: center 40%;",
+        "span": "col-lg-4 col-md-4",
+        "delay": 200,
+        "alt": "Certificate presentation on the stage of Bukhari Auditorium",
+        "icon": "fas fa-award",
+        "title": "On Stage",
+        "caption": "Certificate presentation on the conference stage."
+      },
+      {
+        "image": "gcu_sst_2026_certificate_presentation",
+        "imageStyle": "object-position: center 30%;",
+        "span": "col-lg-4 col-md-4",
+        "delay": 300,
+        "alt": "Sahibzada Muhammad Saeed Bhorvi receiving a certificate in the auditorium",
+        "icon": "fas fa-certificate",
+        "title": "Certificate",
+        "caption": "Presentation of a certificate to Sahibzada Muhammad Saeed Bhorvi."
+      }
+    ]
+  },
+  {
     "slug": "sufism-and-society-2026",
     "date": "2026-11-30",
     "dateLabel": "November 30, 2026",

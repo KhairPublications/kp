@@ -13,9 +13,9 @@ eleventyComputed:
   description: "{{ event.summary }}"
   socialImage: "/assets/images/seminar/optimized/{{ event.poster }}-1200.jpg"
   announcementCta:
-    label: Watch Videos
-    url: "#event-videos"
-    icon: fas fa-play
+    label: "{% if event.videos | length %}Watch Videos{% else %}View Photos{% endif %}"
+    url: "{% if event.videos | length %}#event-videos{% else %}#photo-gallery{% endif %}"
+    icon: "{% if event.videos | length %}fas fa-play{% else %}fas fa-images{% endif %}"
 ---
 {% from "components/seminar.njk" import photoCard, sectionHeader, optimizedImage, videoCard, videoColumn, eventRow %}
 
@@ -96,7 +96,7 @@ eleventyComputed:
 <section class="py-5 position-relative" id="photo-gallery">
   <div class="container event-container">
     {{ sectionHeader("fas fa-camera", "Visual Highlights",
-        "Seminar Photo Gallery", event.galleryBlurb) }}
+        "Photo Gallery", event.galleryBlurb) }}
 
     <div class="row g-4">
       {% for photo in event.gallery %}

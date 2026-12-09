@@ -182,9 +182,11 @@ description: >-
 
     {% set latest = (events | newestFirst)[0] %}
     {% set latestUrl = latest | eventUrl %}
+    {% set mediaAction = { url: latestUrl + "#event-videos", style: "btn-event-secondary", icon: "fas fa-play", label: "Videos" } if latest.videos | length
+       else { url: latestUrl + "#photo-gallery", style: "btn-event-secondary", icon: "fas fa-images", label: "Photos" } %}
     {% set homeActions = [
-      { url: latestUrl,                   style: "btn-event-primary",   icon: "fas fa-arrow-right", label: "Full Event Page" },
-      { url: latestUrl + "#event-videos", style: "btn-event-secondary", icon: "fas fa-play",        label: "Videos" }
+      { url: latestUrl, style: "btn-event-primary", icon: "fas fa-arrow-right", label: "Full Event Page" },
+      mediaAction
     ] %}
     <div class="event-container mx-auto">
       {{ featuredEvent(latest, homeActions) }}

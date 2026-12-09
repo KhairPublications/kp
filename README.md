@@ -108,6 +108,7 @@ on the home page. The other events show as cards under "Earlier Events".
 `src/pages/event-detail.njk` makes one page for each event at
 `/events/<slug>.html`. A video with `"portrait": true` gets a tall 9:16
 frame, for Facebook reels. Set `"platform": "youtube"` for a YouTube video. An event without `press` has no press section.
+If an event has no videos yet, set `"videos": []`. The pages then show a Photos link in place of the Videos link.
 
 ### Adding a page
 
