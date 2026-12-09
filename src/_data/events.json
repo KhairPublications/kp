@@ -88,8 +88,17 @@
         "imageStyle": "object-position: center 30%;"
       }
     ],
-    "videosBlurb": "Video highlights from the conference at GC University, Lahore.",
-    "videos": [],
+    "videosBlurb": "Sahibzada Muhammad Saeed Bhorvi presents his paper at the conference at GC University, Lahore.",
+    "videos": [
+      {
+        "embedUrl": "https://www.youtube.com/embed/qviBR0igx7k",
+        "watchUrl": "https://www.youtube.com/shorts/qviBR0igx7k",
+        "platform": "youtube",
+        "iframeTitle": "Beyond Borders: Sufi Heritage and Peace Building in South Asia | Sahibzada M. Saeed at GCU Lahore",
+        "title": "Beyond Borders: Sufi Heritage and Peace Building in South Asia",
+        "portrait": true
+      }
+    ],
     "galleryBlurb": "Moments from the conference at Bukhari Auditorium, GC University, Lahore.",
     "gallery": [
       {
