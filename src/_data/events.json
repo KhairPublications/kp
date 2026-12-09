@@ -8,7 +8,7 @@
     "title": "Sufism, Science and Technology",
     "subtitle": "1st International Conference at Government College University, Lahore",
     "badge": "International Conference &bull; GC University, Lahore",
-    "summary": "The first international conference on Sufism, science and technology at GC University, Lahore. Sahibzada Muhammad Saeed Bhorvi spoke in the first session on 2 December.",
+    "summary": "The first international conference on Sufism, science and technology at GC University, Lahore. Sahibzada Muhammad Saeed Bhorvi presented a paper on the Sufi heritage of Bhor Sharif, Mianwali, on 2 December.",
     "poster": "gcu_sst_2026_poster",
     "posterAlt": "Conference poster: 1st International Conference on Sufism, Science and Technology, GC University, Lahore",
     "meta": [
@@ -43,18 +43,18 @@
         "value": "<strong>Prof. Dr. Shah Mohyuddin Hashmi</strong>, Allama Iqbal Open University, and <strong>Dr. Saeed Ahmad Saeedi</strong>, University of the Punjab"
       },
       {
-        "icon": "fas fa-comments",
-        "label": "Speakers",
-        "value": "<strong>Sahibzada Muhammad Saeed Bhorvi</strong>, Pir of Bhor Sharif and Founder, Khair Publications (1st session, December 2), and <strong>Dr. Bilal Aslam</strong>, University of Lahore"
+        "icon": "fas fa-file-lines",
+        "label": "Paper Presented",
+        "value": "<strong>Sahibzada Muhammad Saeed Bhorvi</strong>, Pir of Bhor Sharif and Founder, Khair Publications: <em>&ldquo;Beyond Borders: Sufi Heritage, Interfaith Harmony, and Peace building in South Asia: The Case of Bhor Sharif, Mianwali&rdquo;</em> (1st session, December 2)"
       },
       {
         "icon": "fas fa-earth-asia",
         "label": "Participants",
-        "value": "Scholars from Pakistan, Türkiye, the USA, the UK, Malaysia, Bangladesh, Iran and Azerbaijan"
+        "value": "<strong>Dr. Bilal Aslam</strong>, University of Lahore, and scholars from Pakistan, Türkiye, the USA, the UK, Malaysia, Bangladesh, Iran and Azerbaijan"
       }
     ],
     "description": [
-      "The Al-Shadhili Research Centre of GC University, Lahore, held its first international conference on Sufism, science and technology. Sahibzada Muhammad Saeed Bhorvi spoke in the first session on 2 December. The sessions discussed Sufi thought on the responsible use of technology and artificial intelligence, contemplative practice and mental well-being, and care for the natural world."
+      "The Al-Shadhili Research Centre of GC University, Lahore, held its first international conference on Sufism, science and technology. In the first session on 2 December, Sahibzada Muhammad Saeed Bhorvi presented his paper &ldquo;Beyond Borders: Sufi Heritage, Interfaith Harmony, and Peace building in South Asia: The Case of Bhor Sharif, Mianwali&rdquo;. The sessions discussed Sufi thought on the responsible use of technology and artificial intelligence, contemplative practice and mental well-being, and care for the natural world."
     ],
     "highlights": [
       {
@@ -100,7 +100,7 @@
         "alt": "Sahibzada Muhammad Saeed Bhorvi addressing the conference at the GC University podium",
         "icon": "fas fa-microphone",
         "title": "Address",
-        "caption": "Sahibzada Muhammad Saeed Bhorvi addressing the first session on 2 December."
+        "caption": "Sahibzada Muhammad Saeed Bhorvi presenting his paper in the first session on 2 December."
       },
       {
         "image": "gcu_sst_2026_certificate_stage",
