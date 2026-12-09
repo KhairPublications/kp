@@ -1,0 +1,210 @@
+---
+# One page for each event in src/_data/events.json, at /events/<slug>.html.
+pagination:
+  data: events
+  size: 1
+  alias: event
+  addAllPagesToCollections: true
+navKey: events
+bodyClass: theme-hero
+eleventyComputed:
+  permalink: "/events/{{ event.slug }}.html"
+  title: "{{ event.title }}"
+  description: "{{ event.summary }}"
+  socialImage: "/assets/images/seminar/optimized/{{ event.poster }}-1200.jpg"
+  announcementCta:
+    label: Watch Videos
+    url: "#event-videos"
+    icon: fas fa-play
+---
+{% from "components/seminar.njk" import photoCard, sectionHeader, optimizedImage, videoCard, videoColumn, eventRow %}
+
+{% set otherEvents = events | newestFirst | withoutEvent(event) %}
+
+<header class="pt-5 pb-4 text-center">
+  <div class="container event-container">
+    <nav class="event-breadcrumb" aria-label="Breadcrumb">
+      <a href="/events.html">Events</a> <span aria-hidden="true">/</span> <span>{{ event.shortTitle }}</span>
+    </nav>
+    <span class="event-badge"><i class="fas fa-landmark" aria-hidden="true"></i> {{ event.badge | safe }}</span>
+    <h1 class="event-detail__title" data-aos="fade-down">{{ event.title }}</h1>
+    {% if event.subtitle %}<p class="event-subtitle mb-0">{{ event.subtitle | safe }}</p>{% endif %}
+  </div>
+</header>
+
+<!-- Event details: poster beside the facts and a short description -->
+<section class="pb-5" id="event-summary">
+  <div class="container event-container">
+    <div class="event-detail">
+      <a href="/assets/images/seminar/optimized/{{ event.poster }}.jpg" class="event-detail__poster"
+         target="_blank" rel="noopener noreferrer" title="View the full poster">
+        {{ optimizedImage(event.poster, event.posterAlt, "(max-width: 767px) 80vw, 340px") }}
+      </a>
+
+      <div class="event-detail__body">
+        <dl class="event-facts-grid">
+          {% for row in event.meta %}
+          <div class="event-fact">
+            <i class="{{ row.icon }}" aria-hidden="true"></i>
+            <div>
+              <dt>{{ row.label | safe }}</dt>
+              <dd>{{ row.value | safe }}</dd>
+            </div>
+          </div>
+          {% endfor %}
+        </dl>
+
+        <div class="event-detail__about">
+          {% for para in event.description %}
+          <p>{{ para | safe }}</p>
+          {% endfor %}
+        </div>
+
+        <nav class="event-actions" aria-label="On this page">
+          {% if event.videos | length %}
+          <a href="#event-videos" class="btn-event-primary"><i class="fas fa-play" aria-hidden="true"></i> Videos</a>
+          {% endif %}
+          <a href="#photo-gallery" class="btn-event-secondary"><i class="fas fa-images" aria-hidden="true"></i> Photos</a>
+          {% if event.press %}
+          <a href="#press-coverage" class="btn-event-secondary"><i class="far fa-newspaper" aria-hidden="true"></i> Press</a>
+          {% endif %}
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% if event.videos | length %}
+<!-- Video highlights -->
+<section class="py-5 position-relative" id="event-videos">
+  <div class="container event-container">
+    {{ sectionHeader("fas fa-video", "Media Coverage",
+        "Video Highlights", event.videosBlurb) }}
+
+    <div class="row g-4 justify-content-center">
+      {% for video in event.videos %}
+      <div class="{{ videoColumn(video, event.videos) }}" data-aos="{{ 'fade-right' if loop.index0 % 2 == 0 else 'fade-left' }}">
+        {{ videoCard(video) }}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- Photo gallery -->
+<section class="py-5 position-relative" id="photo-gallery">
+  <div class="container event-container">
+    {{ sectionHeader("fas fa-camera", "Visual Highlights",
+        "Seminar Photo Gallery", event.galleryBlurb) }}
+
+    <div class="row g-4">
+      {% for photo in event.gallery %}
+      <div class="{{ photo.span }}" data-aos="fade-up" data-aos-delay="{{ photo.delay }}">
+        {{ photoCard(photo,
+             "/assets/images/seminar/" + photo.image + ".jpeg",
+             "View full high-resolution photo",
+             "(max-width: 600px) 300px, (max-width: 991px) 600px, 600px",
+             false, true) }}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% if event.press %}
+{% set press = event.press %}
+<!-- Press coverage -->
+<section class="py-5 position-relative mb-5" id="press-coverage">
+  <div class="container event-container">
+    {{ sectionHeader("far fa-newspaper", "National Press", "Media Coverage", event.pressBlurb) }}
+
+    <div class="row justify-content-center">
+      <div class="col-lg-10" data-aos="zoom-in">
+        <div class="press-clipping-card">
+          <div class="row g-0 align-items-center">
+
+            <div class="col-md-5">
+              <div class="clipping-image-wrapper p-3">
+                <a href="{{ press.fullImage }}" target="_blank" rel="noopener noreferrer" title="View full high-resolution clipping">
+                  {{ optimizedImage(press.clippingImage, press.clippingAlt, "(max-width: 767px) 90vw, 40vw") }}
+                </a>
+              </div>
+            </div>
+
+            <div class="col-md-7">
+              <div class="press-content-wrapper">
+                <div class="press-source-tag">
+                  <i class="far fa-newspaper" aria-hidden="true"></i> {{ press.source }} &bull; {{ press.date }}
+                </div>
+                <h2 class="text-yellow fw-bold mb-3">{{ press.headline | safe }}</h2>
+                <p class="press-byline fst-italic mb-3">{{ press.byline | safe }}</p>
+
+                {% for para in press.body %}
+                <p class="text-light-custom{% if loop.last %} mb-4{% endif %}">{{ para | safe }}</p>
+                {% endfor %}
+
+                <div class="d-flex flex-wrap gap-3">
+                  <a href="{{ press.articleUrl }}" target="_blank" rel="noopener noreferrer" class="btn-event-primary">
+                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Read Media Coverage
+                  </a>
+                  <a href="{{ press.fullImage }}" target="_blank" rel="noopener noreferrer" class="btn-event-secondary">
+                    <i class="fas fa-search-plus" aria-hidden="true"></i> View Newspaper Clipping
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if otherEvents | length %}
+<!-- Other events -->
+<section class="py-5" id="more-events">
+  <div class="container event-container">
+    <p class="event-group-label"><i class="fas fa-calendar-check" aria-hidden="true"></i> More Events</p>
+    <div class="event-list">
+      {% for other in otherEvents.slice(0, 3) %}
+      {{ eventRow(other) }}
+      {% endfor %}
+    </div>
+    <div class="text-center mt-4">
+      <a href="/events.html" class="btn btn-outline-warning px-4 py-2 rounded-pill fw-semibold">
+        <i class="fas fa-calendar-check me-2" aria-hidden="true"></i> All Events &rarr;
+      </a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- Publications CTA -->
+<section class="py-5 feature-band mb-5" data-aos="clip-bottom">
+  <div class="feature-band__scrim" aria-hidden="true"></div>
+  <div class="container feature-band__body">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-10">
+        <h2 class="content-title text-yellow mb-3">Explore Our Publications</h2>
+        <p class="text-muted-custom mb-4" style="font-size: 1.15rem;">
+          {% if event.publications %}{{ event.publications | safe }}{% else %}Our books on Sufism, Islamic thought, and
+          spiritual heritage are available worldwide on Amazon and through our direct distribution network.{% endif %}
+        </p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="/store.html" class="btn btn-outline-warning px-4 py-2 rounded-pill fw-semibold">
+            <i class="fas fa-store me-1" aria-hidden="true"></i> Visit Store
+          </a>
+          <a href="/events.html" class="btn btn-outline-light px-4 py-2 rounded-pill fw-semibold">
+            <i class="fas fa-calendar-check me-1" aria-hidden="true"></i> All Events
+          </a>
+          <a href="/contact.html" class="btn btn-warning px-4 py-2 rounded-pill fw-semibold text-dark">
+            <i class="fas fa-envelope me-1" aria-hidden="true"></i> Contact for Inquiries
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

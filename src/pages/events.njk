@@ -5,139 +5,49 @@ bodyClass: theme-hero
 description: >-
   Conferences, academic symposia, and heritage book launches organized and
   presented by Khair Publications.
-announcementCta:
-  label: Watch Videos
-  url: "#event-videos"
-  icon: fas fa-play
 ---
-{% from "components/seminar.njk" import spotlight, photoCard, sectionHeader, optimizedImage %}
+{% from "components/seminar.njk" import featuredEvent, eventRow, sectionHeader %}
 
-<header class="py-5 text-center">
+{% set allEvents = events | newestFirst %}
+{% set latest = allEvents[0] %}
+{% set latestUrl = latest | eventUrl %}
+{% set earlierEvents = allEvents | withoutEvent(latest) %}
+
+<header class="pt-5 pb-4 text-center">
   <div class="container">
-    <h1 class="section-title mb-2" data-aos="fade-down">Events</h1>
-    <hr class="border-warning border-2 opacity-100 mx-auto mb-4" style="max-width: 250px;">
-    <p class="subtitle text-light-custom mx-auto" style="max-width: 800px;" data-aos="fade-up">
-      Conferences, academic symposia, and heritage book launches organized and presented by {{ site.name }} to bridge
-      classical wisdom with contemporary discourse.
+    <h1 class="section-title event-page-title mb-2" data-aos="fade-down">Events</h1>
+    <hr class="border-warning border-2 opacity-100 mx-auto mb-3" style="max-width: 180px;">
+    <p class="event-page-intro text-light-custom mx-auto mb-0" data-aos="fade-up">
+      Seminars, academic dialogues, and book launches organized by {{ site.name }}.
     </p>
   </div>
 </header>
 
-<!-- Featured seminar -->
-<section class="py-4 mb-5" id="featured-seminar">
-  <div class="container">
-    {% set eventActions = [
-      { url: "#event-videos",   style: "btn-event-primary",   icon: "fas fa-play",          label: "Watch Event Videos" },
-      { url: "#press-coverage", style: "btn-event-secondary", icon: "far fa-newspaper",     label: "Read Media Coverage" },
-      { url: "#photo-gallery",  style: "btn-event-secondary", icon: "fas fa-images",        label: "Photo Gallery" },
-      { url: "/store.html",     style: "btn-event-secondary", icon: "fas fa-shopping-bag",  label: "View Publications" }
+<!-- Latest event -->
+<section class="pb-5" id="latest-event">
+  <div class="container event-container">
+    <p class="event-group-label"><i class="fas fa-star" aria-hidden="true"></i> Latest Event</p>
+    {% set latestActions = [
+      { url: latestUrl,                   style: "btn-event-primary",   icon: "fas fa-arrow-right", label: "Full Event Page" },
+      { url: latestUrl + "#event-videos", style: "btn-event-secondary", icon: "fas fa-play",        label: "Videos" }
     ] %}
-    {{ spotlight(seminar, eventActions, "2.1rem") }}
+    {{ featuredEvent(latest, latestActions) }}
   </div>
 </section>
 
-<!-- Video highlights -->
-<section class="py-5 position-relative" id="event-videos">
-  <div class="container">
-    {{ sectionHeader("fab fa-facebook", "Media Coverage",
-        "Seminar &amp; Presentation Video Highlights",
-        "Video recordings and speech highlights from the joint IRS and Khair Publications seminar at the Institute of Regional Studies, Islamabad.") }}
-
-    <div class="row g-4 justify-content-center">
-      {% for video in videos %}
-      <div class="col-lg-6 col-md-12" data-aos="{{ video.animation }}">
-        <div class="seminar-video-card">
-          <div class="video-wrapper">
-            <iframe src="{{ video.embedUrl }}"
-                    title="{{ video.iframeTitle }}"
-                    loading="lazy"
-                    allowfullscreen="true"
-                    allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
-          </div>
-          <h3><i class="fas fa-play text-yellow me-2" aria-hidden="true"></i> {{ video.title }}</h3>
-          {% if video.description %}<p>{{ video.description | safe }}</p>{% endif %}
-          <div class="mt-auto">
-            <a href="{{ video.watchUrl }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-warning">
-              <i class="fab fa-facebook me-1" aria-hidden="true"></i> Watch on Facebook
-            </a>
-          </div>
-        </div>
-      </div>
+{% if earlierEvents | length %}
+<!-- Earlier events -->
+<section class="pb-5 mb-4" id="earlier-events">
+  <div class="container event-container">
+    <p class="event-group-label"><i class="fas fa-calendar-check" aria-hidden="true"></i> Earlier Events</p>
+    <div class="event-list">
+      {% for item in earlierEvents %}
+      {{ eventRow(item) }}
       {% endfor %}
     </div>
   </div>
 </section>
-
-<!-- Photo gallery -->
-<section class="py-5 position-relative" id="photo-gallery">
-  <div class="container">
-    {{ sectionHeader("fas fa-camera", "Visual Highlights",
-        "Seminar &amp; Book Launch Photo Gallery",
-        "Capturing distinguished moments, stage presentations, keynote speeches, and scholarly discussions at IRS Islamabad.") }}
-
-    <div class="row g-4">
-      {% for photo in gallery %}
-      <div class="{{ photo.span }}" data-aos="fade-up" data-aos-delay="{{ photo.delay }}">
-        {{ photoCard(photo,
-             "/assets/images/seminar/" + photo.image + ".jpeg",
-             "View full high-resolution photo",
-             "(max-width: 600px) 300px, (max-width: 991px) 600px, 400px",
-             false, true) }}
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- Press coverage -->
-<section class="py-5 position-relative mb-5" id="press-coverage">
-  <div class="container">
-    {{ sectionHeader("far fa-newspaper", "National Press",
-        "Media Coverage",
-        "National print media coverage documenting the joint IRS and Khair Publications seminar and the launch of our English publications.") }}
-
-    <div class="row justify-content-center">
-      <div class="col-lg-10" data-aos="zoom-in">
-        <div class="press-clipping-card">
-          <div class="row g-0 align-items-center">
-
-            <div class="col-md-5">
-              <div class="clipping-image-wrapper p-3">
-                <a href="{{ press.fullImage }}" target="_blank" rel="noopener noreferrer" title="View full high-resolution clipping">
-                  {{ optimizedImage(press.clippingImage, press.clippingAlt, "(max-width: 767px) 90vw, 40vw") }}
-                </a>
-              </div>
-            </div>
-
-            <div class="col-md-7">
-              <div class="press-content-wrapper">
-                <div class="press-source-tag">
-                  <i class="far fa-newspaper" aria-hidden="true"></i> {{ press.source }} &bull; {{ press.date }}
-                </div>
-                <h2 class="text-yellow fw-bold mb-3">{{ press.headline | safe }}</h2>
-                <p class="press-byline fst-italic mb-3">{{ press.byline | safe }}</p>
-
-                {% for para in press.body %}
-                <p class="text-light-custom{% if loop.last %} mb-4{% endif %}">{{ para | safe }}</p>
-                {% endfor %}
-
-                <div class="d-flex flex-wrap gap-3">
-                  <a href="{{ press.articleUrl }}" target="_blank" rel="noopener noreferrer" class="btn-event-primary">
-                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Read Media Coverage
-                  </a>
-                  <a href="{{ press.fullImage }}" target="_blank" rel="noopener noreferrer" class="btn-event-secondary">
-                    <i class="fas fa-search-plus" aria-hidden="true"></i> View Newspaper Clipping
-                  </a>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+{% endif %}
 
 <!-- Publications CTA -->
 <section class="py-5 feature-band mb-5" data-aos="clip-bottom">
@@ -147,7 +57,7 @@ announcementCta:
       <div class="col-lg-10">
         <h2 class="content-title text-yellow mb-3">Explore Our Publications</h2>
         <p class="text-muted-custom mb-4" style="font-size: 1.15rem;">
-          Both books launched at the IRS Seminar, <em>&ldquo;Sufism&rdquo;</em> and
+          Our books on Sufism, Islamic thought, and spiritual heritage, including <em>&ldquo;Sufism&rdquo;</em> and
           <em>&ldquo;Truthful Tales: Authentic Islamic Stories&rdquo;</em>, are available worldwide on Amazon and
           through our direct distribution network.
         </p>
@@ -166,3 +76,14 @@ announcementCta:
     </div>
   </div>
 </section>
+
+{#- Old links such as /events.html#photo-gallery pointed at sections of the
+    IRS seminar, which had this page to itself. Send them to the event page
+    that now holds those sections. -#}
+<script>
+  (() => {
+    const moved = {{ events | legacyAnchorMap | dump | safe }};
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (moved[id] && !document.getElementById(id)) location.replace(`${moved[id]}#${id}`);
+  })();
+</script>

@@ -7,56 +7,6 @@
 } %}
 {% endmacro %}
 
-{# The main event spotlight card, shared by the home page and the events page. #}
-{% macro spotlight(seminar, actions, titleSize="2rem") %}
-<div class="event-spotlight-card" data-aos="zoom-in">
-  <div class="row g-4 align-items-center">
-
-    <div class="col-lg-5 col-md-12">
-      <div class="event-poster-container">
-        {{ optimizedImage(seminar.poster, seminar.posterAlt,
-             "(max-width: 600px) 300px, (max-width: 991px) 600px, 500px") }}
-      </div>
-    </div>
-
-    <div class="col-lg-7 col-md-12">
-      <span class="event-badge">
-        <i class="fas fa-landmark" aria-hidden="true"></i> {{ seminar.badge | safe }}
-      </span>
-
-      <h2 class="text-yellow fw-bold mb-3 event-spotlight-card__title" style="font-size: {{ titleSize }};">
-        {{ seminar.title }}
-      </h2>
-
-      <ul class="event-meta-list">
-        {% for row in seminar.meta %}
-        <li>
-          <i class="{{ row.icon }}" aria-hidden="true"></i>
-          <span><strong>{{ row.label | safe }}:</strong> {{ row.value | safe }}</span>
-        </li>
-        {% endfor %}
-      </ul>
-
-      <div class="event-description text-light-custom">
-        {% for para in seminar.description %}
-        <p{% if loop.last %} class="mb-0"{% endif %}>{{ para | safe }}</p>
-        {% endfor %}
-      </div>
-
-      <div class="event-actions">
-        {% for action in actions %}
-        <a href="{{ action.url }}" class="{{ action.style }}"
-           {% if action.external %}target="_blank" rel="noopener noreferrer"{% endif %}>
-          <i class="{{ action.icon }}" aria-hidden="true"></i> {{ action.label | safe }}
-        </a>
-        {% endfor %}
-      </div>
-    </div>
-
-  </div>
-</div>
-{% endmacro %}
-
 {# One photo tile in a gallery grid. #}
 {% macro photoCard(photo, href, linkTitle, sizes, compact=false, external=false) %}
 <div class="seminar-photo-card">
@@ -82,4 +32,99 @@
   <h2 class="text-yellow fw-bold mt-2 section-header__title">{{ title | safe }}</h2>
   <p class="text-light-custom mx-auto section-header__blurb">{{ blurb | safe }}</p>
 </div>
+{% endmacro %}
+
+{# One embedded video (YouTube or Facebook). A portrait reel gets a tall 9:16 frame. #}
+{% macro videoCard(video) %}
+<div class="seminar-video-card">
+  <div class="video-wrapper{% if video.portrait %} video-wrapper--portrait{% endif %}">
+    <iframe src="{{ video.embedUrl }}"
+            title="{{ video.iframeTitle }}"
+            loading="lazy"
+            allowfullscreen="true"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+  </div>
+  <h3><i class="fas fa-play text-yellow me-2" aria-hidden="true"></i> {{ video.title }}</h3>
+  {% if video.description %}<p>{{ video.description | safe }}</p>{% endif %}
+  <div class="mt-auto">
+    <a href="{{ video.watchUrl }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-warning">
+      {% if video.platform == "youtube" %}
+      <i class="fab fa-youtube me-1" aria-hidden="true"></i> Watch on YouTube
+      {% else %}
+      <i class="fab fa-facebook me-1" aria-hidden="true"></i> Watch on Facebook
+      {% endif %}
+    </a>
+  </div>
+</div>
+{% endmacro %}
+
+{# Bootstrap column classes for one video in a set: a portrait reel is
+   narrow, and a landscape video beside a reel gets the wider column. #}
+{% macro videoColumn(video, videos) -%}
+{%- if video.portrait %}col-lg-4 col-md-6{% elif videos | selectattr("portrait") | length %}col-lg-8 col-md-12{% else %}col-lg-6 col-md-12{% endif -%}
+{%- endmacro %}
+
+{# The newest event: poster, key facts, short summary, actions, and a strip
+   of photos. Used on the home page and the events page. The full details
+   are on the event page. #}
+{% macro featuredEvent(event, actions) %}
+{% set href = event | eventUrl %}
+<article class="featured-event" data-aos="fade-up">
+  <div class="featured-event__main">
+    <a href="{{ href }}" class="featured-event__poster" tabindex="-1" aria-hidden="true">
+      {{ optimizedImage(event.poster, event.posterAlt, "(max-width: 767px) 80vw, 320px") }}
+    </a>
+    <div class="featured-event__body">
+      <span class="event-badge"><i class="fas fa-landmark" aria-hidden="true"></i> {{ event.badge | safe }}</span>
+      <h2 class="featured-event__title"><a href="{{ href }}">{{ event.title }}</a></h2>
+      {% if event.subtitle %}<p class="event-subtitle">{{ event.subtitle | safe }}</p>{% endif %}
+      <ul class="event-facts">
+        {% for row in event.meta.slice(0, 3) %}
+        <li><i class="{{ row.icon }}" aria-hidden="true"></i><span>{{ row.value | safe }}</span></li>
+        {% endfor %}
+      </ul>
+      <p class="featured-event__summary">{{ event.summary }}</p>
+      <div class="event-actions">
+        {% for action in actions %}
+        <a href="{{ action.url }}" class="{{ action.style }}"
+           {% if action.external %}target="_blank" rel="noopener noreferrer"{% endif %}>
+          <i class="{{ action.icon }}" aria-hidden="true"></i> {{ action.label | safe }}
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  {% if event.highlights | length %}
+  <div class="featured-event__strip">
+    {% for photo in event.highlights.slice(0, 4) %}
+    <a href="{{ href }}#{{ photo.anchor }}" class="featured-event__thumb" title="{{ photo.linkTitle }}">
+      {{ optimizedImage(photo.image, photo.alt, "(max-width: 767px) 50vw, 280px", photo.imageStyle) }}
+      <span><i class="{{ photo.icon }}" aria-hidden="true"></i> {{ photo.title | safe }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+</article>
+{% endmacro %}
+
+{# One earlier event as a row: small poster, date, title, summary, link. #}
+{% macro eventRow(event) %}
+{% set href = event | eventUrl %}
+<article class="event-row" data-aos="fade-up">
+  <a href="{{ href }}" class="event-row__poster" tabindex="-1" aria-hidden="true">
+    {{ optimizedImage(event.poster, event.posterAlt, "180px") }}
+  </a>
+  <div class="event-row__body">
+    <p class="event-row__meta">
+      <span><i class="far fa-calendar-alt" aria-hidden="true"></i> {{ event.dateLabel }}</span>
+      <span><i class="fas fa-location-dot" aria-hidden="true"></i> {{ event.city }}</span>
+    </p>
+    <h3 class="event-row__title"><a href="{{ href }}">{{ event.title }}</a></h3>
+    <p class="event-row__summary">{{ event.summary }}</p>
+    <a href="{{ href }}" class="event-row__link">
+      View event: videos, photos and press <i class="fas fa-arrow-right" aria-hidden="true"></i>
+    </a>
+  </div>
+</article>
 {% endmacro %}

@@ -110,6 +110,33 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
 
+  /**
+   * Events from src/_data/events.json, newest first. The sort uses the ISO
+   * `date` of each event, so the order in the JSON file is not important.
+   */
+  eleventyConfig.addFilter("newestFirst", (events) =>
+    [...events].sort((a, b) => b.date.localeCompare(a.date))
+  );
+
+  /** The events in a list, except the given event. */
+  eleventyConfig.addFilter("withoutEvent", (events, event) =>
+    events.filter((e) => e.slug !== event.slug)
+  );
+
+  /** The URL of the detail page of an event. */
+  const eventUrl = (event) => `/events/${event.slug}.html`;
+  eleventyConfig.addFilter("eventUrl", eventUrl);
+
+  /**
+   * Map of old /events.html anchors to the event page that now holds them.
+   * An event lists its old anchors in `legacyAnchors`.
+   */
+  eleventyConfig.addFilter("legacyAnchorMap", (events) =>
+    Object.fromEntries(
+      events.flatMap((e) => (e.legacyAnchors || []).map((a) => [a, eventUrl(e)]))
+    )
+  );
+
   // ---------------------------------------------------------------------
   // Shortcodes
   // ---------------------------------------------------------------------

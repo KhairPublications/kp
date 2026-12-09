@@ -1,0 +1,357 @@
+[
+  {
+    "slug": "sufism-and-society-2026",
+    "date": "2026-11-30",
+    "dateLabel": "November 30, 2026",
+    "city": "Lahore",
+    "shortTitle": "Sufism and Society, Lahore",
+    "title": "Sufism and Society",
+    "subtitle": "What Can Today&rsquo;s Society Learn from Sufism?",
+    "badge": "National Seminar &bull; Leaders Law College, Lahore",
+    "summary": "A national seminar at Leaders Law College, Lahore, with CALPS, on the deep link between Sufism and society, and on reform that starts with the individual.",
+    "poster": "sufism_society_2026_poster",
+    "posterAlt": "Official seminar poster: Sufism and Society - Khair Publications, Leaders Law College, Lahore",
+    "meta": [
+      {
+        "icon": "far fa-calendar-alt",
+        "label": "Date &amp; Time",
+        "value": "Monday, November 30, 2026 &bull; 3:00 PM"
+      },
+      {
+        "icon": "fas fa-location-dot",
+        "label": "Venue",
+        "value": "Leaders Law College, Sector C-1, Township, Lahore"
+      },
+      {
+        "icon": "fas fa-handshake",
+        "label": "Organizers",
+        "value": "Jointly organized by <strong>Khair Publications</strong>, the <strong>Center for Advanced Legal and Policy Studies (CALPS)</strong> &amp; <strong>Leaders Law College</strong>"
+      },
+      {
+        "icon": "fas fa-user-tie",
+        "label": "Presided by",
+        "value": "<strong>Sahibzada Muhammad Saeed Bhorvi</strong>, Pir of Bhor Sharif and Founder, Khair Publications"
+      },
+      {
+        "icon": "fas fa-microphone-lines",
+        "label": "Special Lecture",
+        "value": "<strong>Prof. Dr. Saeed Ahmad Saeedi</strong>, Chairman, Department of Islamic Studies, University of the Punjab, Lahore"
+      },
+      {
+        "icon": "fas fa-microphone-lines",
+        "label": "Keynote Speaker",
+        "value": "<strong>Advocate Muhammad Younus</strong>, Chairman, Leaders Law College, Lahore"
+      },
+      {
+        "icon": "fas fa-comments",
+        "label": "Speakers",
+        "value": "<strong>Dr. Sohail Ahmad</strong>, Head of Criminology, University of Lahore, and <strong>Dr. Abdullah Awan</strong>, Director, Leaders Law College"
+      },
+      {
+        "icon": "fas fa-user-graduate",
+        "label": "Moderator",
+        "value": "<strong>Dr. Bilal Aslam</strong>, Professor of International Relations, University of Lahore"
+      }
+    ],
+    "description": [
+      "Khair Publications, CALPS and Leaders Law College held this seminar on the link between Sufism and society. The speakers said that social reform starts with the individual, and that Sufism builds the character that a peaceful and ethical society needs. Teachers, students and guests attended in large numbers."
+    ],
+    "highlights": [
+      {
+        "image": "sufism_society_2026_address_sms",
+        "alt": "Sahibzada Muhammad Saeed Bhorvi at the podium",
+        "icon": "fas fa-microphone",
+        "title": "Presidential Address",
+        "caption": "Sahibzada Muhammad Saeed Bhorvi addressing the seminar.",
+        "anchor": "photo-gallery",
+        "linkTitle": "View Presidential Address in Gallery",
+        "imageStyle": "object-position: center 15%;"
+      },
+      {
+        "image": "sufism_society_2026_panel_audience",
+        "alt": "Panel and audience in the seminar hall",
+        "icon": "fas fa-users",
+        "title": "Panel and Audience",
+        "caption": "Speakers, teachers, and students in the seminar hall.",
+        "anchor": "photo-gallery",
+        "linkTitle": "View Panel and Audience in Gallery"
+      },
+      {
+        "image": "sufism_society_2026_book_presentation",
+        "alt": "Presentation of the book Truthful Tales",
+        "icon": "fas fa-gift",
+        "title": "Book Presentation",
+        "caption": "Presentation of &ldquo;Truthful Tales&rdquo; as a souvenir.",
+        "anchor": "photo-gallery",
+        "linkTitle": "View Book Presentation in Gallery",
+        "imageStyle": "object-position: center 25%;"
+      }
+    ],
+    "videosBlurb": "Video highlights from the &ldquo;Sufism and Society&rdquo; seminar at Leaders Law College, Lahore.",
+    "videos": [
+      {
+        "embedUrl": "https://www.youtube.com/embed/kfMslCJKEuc",
+        "watchUrl": "https://www.youtube.com/watch?v=kfMslCJKEuc",
+        "platform": "youtube",
+        "iframeTitle": "Sufism and Society: An Intellectual and Academic Seminar",
+        "title": "Sufism and Society: An Intellectual and Academic Seminar"
+      },
+      {
+        "embedUrl": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2091536534879536%2F&show_text=false&width=280&t=0",
+        "watchUrl": "https://www.facebook.com/reel/2091536534879536/",
+        "iframeTitle": "Sufism and Society Seminar - Reel",
+        "title": "Seminar Reel",
+        "portrait": true,
+        "platform": "facebook"
+      }
+    ],
+    "galleryBlurb": "Moments from the addresses, the panel discussion, and the presentation of souvenirs at Leaders Law College, Lahore.",
+    "gallery": [
+      {
+        "image": "sufism_society_2026_panel_audience",
+        "span": "col-lg-6 col-md-12",
+        "delay": 100,
+        "alt": "Panel of speakers and audience at the Sufism and Society seminar",
+        "icon": "fas fa-users",
+        "title": "Panel Discussion",
+        "caption": "The panel of speakers and a full hall of guests, teachers, and students."
+      },
+      {
+        "image": "sufism_society_2026_address_sms",
+        "imageStyle": "object-position: center 15%;",
+        "span": "col-lg-3 col-md-6",
+        "delay": 200,
+        "alt": "Sahibzada Muhammad Saeed Bhorvi addressing the seminar at the podium",
+        "icon": "fas fa-microphone",
+        "title": "Presidential Address",
+        "caption": "Sahibzada Muhammad Saeed Bhorvi, who presided over the seminar, addressing the gathering."
+      },
+      {
+        "image": "sufism_society_2026_book_presentation",
+        "imageStyle": "object-position: center 25%;",
+        "span": "col-lg-3 col-md-6",
+        "delay": 300,
+        "alt": "Presentation of the book Truthful Tales to a guest",
+        "icon": "fas fa-gift",
+        "title": "Souvenir Presentation",
+        "caption": "Presentation of &ldquo;Truthful Tales&rdquo; as a commemorative souvenir."
+      }
+    ]
+  },
+  {
+    "slug": "ideology-of-pakistan-irs-2026",
+    "date": "2026-09-02",
+    "dateLabel": "September 2, 2026",
+    "city": "Islamabad",
+    "shortTitle": "IRS Seminar, Islamabad",
+    "title": "Ideology of Pakistan and the Role of Islamic Scholars",
+    "badge": "National Seminar &bull; IRS Islamabad",
+    "summary": "A national seminar with the Institute of Regional Studies on the ideology of Pakistan and the role of Islamic scholars, with the launch of the English editions of “Sufism” and “Truthful Tales”.",
+    "poster": "irs_seminar_2026_poster",
+    "posterAlt": "Official Seminar Poster: Ideology of Pakistan and the Role of Islamic Scholars - IRS & Khair Publications",
+    "meta": [
+      {
+        "icon": "far fa-calendar-alt",
+        "label": "Date &amp; Time",
+        "value": "Wednesday, September 02, 2026 &bull; 11:30 AM"
+      },
+      {
+        "icon": "fas fa-location-dot",
+        "label": "Venue",
+        "value": "Institute of Regional Studies (IRS), Ataturk Avenue, F-5/2, Islamabad"
+      },
+      {
+        "icon": "fas fa-handshake",
+        "label": "Organizers",
+        "value": "Jointly organized by <strong>Institute of Regional Studies (IRS)</strong> &amp; <strong>Khair Publications</strong>"
+      },
+      {
+        "icon": "fas fa-microphone-lines",
+        "label": "Keynote Address",
+        "value": "<strong>Sahibzada Muhammad Saeed</strong> (Founder, Khair Publications) on <em>&ldquo;Role of Sufia-e-Karam &amp; Ideology of Pakistan&rdquo;</em>"
+      },
+      {
+        "icon": "fas fa-book-open",
+        "label": "Book Presentation",
+        "value": "Newly translated English editions of <strong>&ldquo;Sufism&rdquo;</strong> and <strong>&ldquo;Truthful Tales&rdquo;</strong> formally presented"
+      }
+    ],
+    "description": [
+      "At the beginning of the seminar, Sahibzada Muhammad Saeed Bhorvi, founder of Khair Publications, addressed the gathering and highlighted the objectives of the seminar and the profound significance of its theme.",
+      "On this occasion, Allama Sahibzada Muhammad Masoom Bhorvi, along with distinguished religious scholars, academics, and intellectuals, participated as special guests. The speakers shared their comprehensive perspectives on the intellectual and ideological background of the creation of Pakistan and the spiritual contributions of Sufi saints in the subcontinent."
+    ],
+    "highlights": [
+      {
+        "image": "irs_seminar_book_launch_stage",
+        "alt": "Stage Book Launch",
+        "icon": "fas fa-book-open",
+        "title": "Book Launch Stage",
+        "caption": "Formal presentation of Sufism &amp; Truthful Tales.",
+        "linkTitle": "View Book Launch in Gallery",
+        "anchor": "photo-gallery"
+      },
+      {
+        "image": "irs_seminar_speech_sms",
+        "alt": "Keynote Speech",
+        "icon": "fas fa-microphone",
+        "title": "Keynote Address",
+        "caption": "Sahibzada Muhammad Saeed addressing the seminar.",
+        "linkTitle": "View Keynote Address in Gallery",
+        "anchor": "photo-gallery"
+      },
+      {
+        "image": "irs_seminar_hall_audience",
+        "alt": "Audience Hall",
+        "icon": "fas fa-users",
+        "title": "Seminar Hall",
+        "caption": "Scholars, researchers, and dignitaries at IRS auditorium.",
+        "linkTitle": "View Audience Hall in Gallery",
+        "anchor": "photo-gallery"
+      },
+      {
+        "image": "the_news_article_cropped",
+        "alt": "Media Coverage",
+        "icon": "far fa-newspaper",
+        "title": "Media Coverage",
+        "caption": "National print media report by Rasheed Khalid.",
+        "linkTitle": "View Media Coverage",
+        "imageStyle": "object-fit: contain; background: #fff;",
+        "anchor": "press-coverage"
+      }
+    ],
+    "videosBlurb": "Video recordings and speech highlights from the joint IRS and Khair Publications seminar at the Institute of Regional Studies, Islamabad.",
+    "videos": [
+      {
+        "embedUrl": "https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F3116985535299102%2F&show_text=false&width=560&t=0",
+        "watchUrl": "https://www.facebook.com/reel/3116985535299102/",
+        "iframeTitle": "Seminar Highlights - Part 1",
+        "title": "Seminar Video Highlights (Part 1)",
+        "platform": "facebook"
+      },
+      {
+        "embedUrl": "https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1101511899108775%2F&show_text=false&width=560&t=0",
+        "watchUrl": "https://www.facebook.com/reel/1101511899108775/",
+        "iframeTitle": "Seminar Highlights - Part 2",
+        "title": "Seminar Video Highlights (Part 2)",
+        "platform": "facebook"
+      }
+    ],
+    "galleryBlurb": "Capturing distinguished moments, stage presentations, keynote speeches, and scholarly discussions at IRS Islamabad.",
+    "gallery": [
+      {
+        "image": "irs_seminar_book_launch_stage",
+        "imageStyle": "object-position: center 20%;",
+        "span": "col-lg-4 col-md-6",
+        "delay": 100,
+        "alt": "Formal presentation of Sufism and Truthful Tales books on stage",
+        "icon": "fas fa-book-open",
+        "title": "Formal Book Presentation",
+        "caption": "Sahibzada Muhammad Saeed presenting the new English editions of &ldquo;Sufism&rdquo; and &ldquo;Truthful Tales&rdquo; to distinguished guests on stage."
+      },
+      {
+        "image": "irs_seminar_speech_sms",
+        "imageStyle": "object-position: center 30%;",
+        "span": "col-lg-4 col-md-6",
+        "delay": 200,
+        "alt": "Keynote address by Sahibzada Muhammad Saeed at IRS Islamabad",
+        "icon": "fas fa-microphone",
+        "title": "Keynote Address",
+        "caption": "Sahibzada Muhammad Saeed delivering the keynote speech on the intellectual roots of Sufism and the ideology of Pakistan."
+      },
+      {
+        "image": "irs_seminar_book_launch_closeup",
+        "span": "col-lg-4 col-md-6",
+        "delay": 300,
+        "alt": "Close-up presentation of Khair Publications books",
+        "icon": "fas fa-award",
+        "title": "Dual Book Unveiling",
+        "caption": "A close-up view of the formal unveiling of Khair Publications' newly published English works."
+      },
+      {
+        "image": "irs_seminar_hall_audience",
+        "span": "col-lg-4 col-md-6",
+        "delay": 100,
+        "alt": "Audience and dignitaries in the IRS Islamabad hall",
+        "icon": "fas fa-users",
+        "title": "Distinguished Audience",
+        "caption": "Scholars, researchers, diplomats, and intellectuals gathered at the Institute of Regional Studies hall."
+      },
+      {
+        "image": "irs_seminar_panel_sms_rizwan",
+        "span": "col-lg-4 col-md-6",
+        "delay": 200,
+        "alt": "Panel discussion and dialogue at the seminar",
+        "icon": "fas fa-comments",
+        "title": "Scholarly Dialogue",
+        "caption": "Interactive discussion on contemporary relevance of Islamic teachings and regional harmony."
+      },
+      {
+        "image": "irs_seminar_presentation_slide",
+        "span": "col-lg-4 col-md-6",
+        "delay": 300,
+        "alt": "Presentation slide during the seminar session",
+        "icon": "fas fa-desktop",
+        "title": "Research Presentation",
+        "caption": "Academic presentation showcasing historical timeline and the contributions of subcontinental Sufi scholars."
+      },
+      {
+        "image": "irs_seminar_speech_sultan_nasir",
+        "span": "col-lg-3 col-md-6",
+        "delay": 100,
+        "alt": "Address by Sultan Nasir at the seminar",
+        "icon": "fas fa-user-tie",
+        "title": "Address: Sultan Nasir",
+        "caption": "Sharing insights on preserving classical Islamic literature and research."
+      },
+      {
+        "image": "irs_seminar_speech_dr_rehman",
+        "span": "col-lg-3 col-md-6",
+        "delay": 200,
+        "alt": "Address by Dr. Rehman at the seminar",
+        "icon": "fas fa-user-graduate",
+        "title": "Address: Dr. Rehman",
+        "caption": "Reflecting on the enduring legacy of Sufi masters and Khair Publications."
+      },
+      {
+        "image": "irs_seminar_speech_guest",
+        "span": "col-lg-3 col-md-6",
+        "delay": 300,
+        "alt": "Address by distinguished guest speaker at the seminar",
+        "icon": "fas fa-microphone-lines",
+        "title": "Guest Address",
+        "caption": "Distinguished guest address highlighting the role of Ulema and spiritual scholars."
+      },
+      {
+        "image": "irs_seminar_interview_sultan_nasir",
+        "span": "col-lg-3 col-md-6",
+        "delay": 400,
+        "alt": "Media interview with Sultan Nasir at the seminar",
+        "icon": "fas fa-video",
+        "title": "Media Interview",
+        "caption": "Post-session media interview on the significance of the seminar and book launch."
+      }
+    ],
+    "pressBlurb": "National print media coverage documenting the joint IRS and Khair Publications seminar and the launch of our English publications.",
+    "press": {
+      "source": "Media Coverage",
+      "date": "September 04, 2026",
+      "headline": "Role of Ulema, Sufis Vital to Understanding Pakistan&rsquo;s Ideology",
+      "byline": "By Rasheed Khalid &bull; Special Report",
+      "clippingImage": "the_news_article_cropped",
+      "fullImage": "/assets/images/seminar/the_news_article_2026_09_04.jpeg",
+      "clippingAlt": "Media coverage: Role of Ulema, Sufis vital to understanding Pakistan's ideology",
+      "articleUrl": "https://www.thenews.pk/print/1435496-role-of-ulema-sufis-vital-to-understanding-pakistan-s-ideology",
+      "body": [
+        "Prominent national coverage highlighting the key addresses delivered at the seminar organized jointly by the Institute of Regional Studies (IRS) and Khair Publications. The report documents how speakers emphasized that the spiritual traditions of Sufi saints and Muslim scholars form the intellectual cornerstone of Pakistan's ideological identity.",
+        "The article specifically features the formal launch of the newly published English translations of <strong>&ldquo;Sufism&rdquo;</strong> and <strong>&ldquo;Truthful Tales&rdquo;</strong> by Khair Publications, recognizing their contribution to introducing authentic Islamic thought to global English-speaking audiences."
+      ]
+    },
+    "publications": "Both books launched at the IRS Seminar, <em>&ldquo;Sufism&rdquo;</em> and <em>&ldquo;Truthful Tales: Authentic Islamic Stories&rdquo;</em>, are available worldwide on Amazon and through our direct distribution network.",
+    "legacyAnchors": [
+      "featured-seminar",
+      "event-videos",
+      "photo-gallery",
+      "press-coverage"
+    ]
+  }
+]

@@ -8,7 +8,7 @@ description: >-
   literature, academic research, Sufi thought, and contemporary writing.
 ---
 {% from "components/book-card.njk" import bookCard %}
-{% from "components/seminar.njk" import spotlight, photoCard %}
+{% from "components/seminar.njk" import featuredEvent %}
 
 <header class="position-relative">
   <div class="bg-dark-custom p-2 p-lg-5 m-3 m-lg-4 rounded-4">
@@ -180,24 +180,19 @@ description: >-
       </p>
     </div>
 
+    {% set latest = (events | newestFirst)[0] %}
+    {% set latestUrl = latest | eventUrl %}
     {% set homeActions = [
-      { url: "/events.html#event-videos", style: "btn-event-primary",   icon: "fas fa-play",      label: "Watch Event Videos" },
-      { url: "/events.html",              style: "btn-event-secondary", icon: "fas fa-images",    label: "Full Event Coverage &amp; Gallery &rarr;" },
-      { url: seminar.pressUrl,            style: "btn-event-secondary", icon: "far fa-newspaper", label: "Read Media Coverage", external: true }
+      { url: latestUrl,                   style: "btn-event-primary",   icon: "fas fa-arrow-right", label: "Full Event Page" },
+      { url: latestUrl + "#event-videos", style: "btn-event-secondary", icon: "fas fa-play",        label: "Videos" }
     ] %}
-    {{ spotlight(seminar, homeActions) }}
-
-    <div class="row g-4 mt-4">
-      {% for photo in seminar.highlights %}
-      <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="{{ loop.index0 * 110 }}">
-        {{ photoCard(photo, photo.href, photo.linkTitle, "(max-width: 600px) 300px, 400px", true) }}
-      </div>
-      {% endfor %}
+    <div class="event-container mx-auto">
+      {{ featuredEvent(latest, homeActions) }}
     </div>
 
     <div class="text-center mt-4 pt-2">
       <a href="/events.html" class="btn btn-outline-warning px-4 py-2 rounded-pill fw-semibold">
-        <i class="fas fa-calendar-check me-2" aria-hidden="true"></i> View All Photos, Videos &amp; Press Details &rarr;
+        <i class="fas fa-calendar-check me-2" aria-hidden="true"></i> View All Events &rarr;
       </a>
     </div>
 

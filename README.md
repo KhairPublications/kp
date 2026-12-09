@@ -38,10 +38,7 @@ src/
     board.json            Editorial board members
     team.json             Patron, founder, and staff
     books.json            Catalogue, shared by the store and home carousel
-    seminar.json          Featured event
-    gallery.json          Event photo grid
-    videos.json           Event video embeds
-    press.json            Press coverage
+    events.json           All events: details, photos, videos, press
   _includes/
     layouts/              base.njk wraps every page; page.njk adds a heading
     partials/             head, announcement bar, navbar, footer, scripts
@@ -92,8 +89,25 @@ load the same entry point. No bundler is involved.
 | Add a board or team member | `src/_data/board.json`, `src/_data/team.json` |
 | Change the announcement bar | `src/_data/announcement.json` |
 | Add a menu item | `src/_data/navigation.json` |
+| Add an event | `src/_data/events.json` (see below) |
 | Change brand colours or type scale | `src/assets/css/base/tokens.css` |
 | Add a page | New `.njk` file in `src/pages/` |
+
+### Adding an event
+
+1. Put the photos in `src/assets/images/seminar/` as `.jpeg` files, with a
+   prefix for the event (for example `sufism_society_2026_panel.jpeg`).
+2. Run `npm run optimize-images` and commit the files in `optimized/`.
+3. Add an object to `src/_data/events.json`. Copy an existing event and
+   change the fields. `slug` gives the URL, and `date` (ISO format) gives the
+   order.
+4. If the event is the newest, update `src/_data/announcement.json`.
+
+The newest event (by `date`) gets the large spotlight on the events page and
+on the home page. The other events show as cards under "Earlier Events".
+`src/pages/event-detail.njk` makes one page for each event at
+`/events/<slug>.html`. A video with `"portrait": true` gets a tall 9:16
+frame, for Facebook reels. Set `"platform": "youtube"` for a YouTube video. An event without `press` has no press section.
 
 ### Adding a page
 

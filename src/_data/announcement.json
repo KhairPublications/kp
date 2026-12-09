@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "badge": "Event Update",
-  "title": "IRS Seminar &bull; Islamabad:",
-  "text": "&ldquo;Ideology of Pakistan and the Role of Islamic Scholars&rdquo;",
+  "title": "National Seminar &bull; Lahore:",
+  "text": "&ldquo;Sufism and Society&rdquo; at Leaders Law College",
   "cta": {
     "label": "Seminar Details",
-    "url": "/events.html",
+    "url": "/events/sufism-and-society-2026.html",
     "icon": "fas fa-calendar-check"
   }
 }
